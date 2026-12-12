@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/telar-studio/.github/main/profile/logo-512.png" width="132" alt="Telar Studio">
+  <img src="https://raw.githubusercontent.com/telar-studio/.github/main/profile/medaglione.png" width="140" alt="Telar Studio">
 </p>
 
 <h1 align="center">Telar Studio</h1>
